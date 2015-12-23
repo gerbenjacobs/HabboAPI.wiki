@@ -22,7 +22,7 @@ returns a `string`
 # getId()
 returns a `string`
 # getOwnerUniqueId()
-returns a `string`
+returns a `string` (this is a HHID.)
 # getTags()
 returns a `array`
 # getCategories()
@@ -39,6 +39,7 @@ returns a `boolean`
 returns a `string`
 # getImageUrl()
 returns a `string`
+
+Url will response `forbidden access`, probably only accessible for Habbo Staff.
 # getRating()
 returns a `int`
-
