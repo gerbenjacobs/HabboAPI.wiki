@@ -1,4 +1,4 @@
-#### Habbo Entity
+# Habbo Entity
 Functions of the Habbo Entity.
 * [getHabboName()](#getHabboName)
 * [getFigureString()](#getFigureString)
@@ -10,19 +10,19 @@ Functions of the Habbo Entity.
 * [hasProfile()](#hasProfile)
 
 ***
-### getHabboName()
+# getHabboName()
 returns a `string`
-### getFigureString()
+# getFigureString()
 returns a `string`
-### getId()
+# getId()
 returns a `string`
-### getMemberSince()
+# getMemberSince()
 returns a `carbon date object`
-### getMotto()
+# getMotto()
 returns a `string`
-### getProfileVisible()
+# getProfileVisible()
 returns a `boolean`
-### getSelectedBadges()
+# getSelectedBadges()
 returns (maximum of) five `badge entities`
-### hasProfile()
+# hasProfile()
 returns a `boolean`
