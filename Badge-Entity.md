@@ -1,5 +1,5 @@
 # Badge Entity
-Functions of the Habbo Entity.
+Functions of the Badge Entity.
 * [getCode()](#getCode)
 * [getName()](#getName)
 * [getBadgeIndex()](#getBadgeIndex)
