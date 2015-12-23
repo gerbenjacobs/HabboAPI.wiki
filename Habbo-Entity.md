@@ -23,6 +23,6 @@ returns a `string`
 # getProfileVisible()
 returns a `boolean`
 # getSelectedBadges()
-returns (maximum of) five `badge entities`
+returns maximum five `badge entities objects`
 # hasProfile()
 returns a `boolean`
