@@ -1,5 +1,13 @@
 #### Habbo Entity
 Functions of the Habbo Entity.
+* [getHabboName()](#getHabboName)
+* [getFigureString()](#getFigureString)
+* [getId()](#getId)
+* [getMemberSince()](#getMemberSince)
+* [getMotto()](#getMotto)
+* [getProfileVisible()](#getProfileVisible)
+* [getSelectedBadges()](#getSelectedBadges)
+* [hasProfile()](#hasProfile)
 
 ***
 ### getHabboName()
